@@ -1,0 +1,5 @@
+Q1: It has "needs: test" because it is like a check to not let broken code into the package and if it is broken, the job fails, it will be skipped.
+
+Q2: Continuous Delivery means that the code will be in an activate prepare state to where it can be deploy without delay. Continuous Deployment means that it will instantly push every change into production without the need of human assistance if it passes the automatic testing.
+
+Q3: Jenkins would be more favorable because it is self hosted which means can be custom to your needs compare to GitHub actions. As it is more extensible via plugins a company might prefer Jenkins because of having full autonomy over premises and also secrecy.
